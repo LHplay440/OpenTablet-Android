@@ -1,4 +1,4 @@
-# WacomMapper
+# OpenTablet-Mobile
 
 [![Version](https://img.shields.io/github/v/tag/sebastianabanto/WacomMapper?label=version)](https://github.com/sebastianabanto/WacomMapper/releases)
 ![Platform](https://img.shields.io/badge/platform-Android-3DDC84?logo=android&logoColor=white)
